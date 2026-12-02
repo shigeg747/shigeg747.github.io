@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja" style="background:#14161a;color:#eceef2;">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="デザイン約25年の非エンジニアが、AIで仕事の仕組みを作っています。動いているものと、数字を載せています。">
+<title>しげじー｜AIで仕事の仕組みを作っています</title>
+<style>
+html,body{margin:0;padding:0;background:#14161a;color:#eceef2;}
+*{box-sizing:border-box;}
+body{font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.9;font-size:16px;}
+main{max-width:680px;margin:0 auto;padding:24px 18px 64px;background:#14161a;color:#eceef2;}
+section{background:#14161a;color:#eceef2;padding:28px 0;border-top:1px solid #333842;}
+footer{background:#14161a;color:#9aa1ad;max-width:680px;margin:0 auto;padding:0 18px 40px;font-size:13px;}
+h1{font-size:24px;line-height:1.5;margin:8px 0 12px;color:#fff;}
+h2{font-size:20px;line-height:1.5;margin:0 0 12px;color:#fff;}
+h3{font-size:17px;line-height:1.5;margin:0 0 8px;color:#fff;}
+p,li,dd{color:#eceef2;}
+.sub{color:#c9ced8;}
+.small{font-size:13px;color:#9aa1ad;}
+ul{padding-left:1.3em;}
+.nums{margin:20px 0;}
+.num{background:#1d2026;color:#eceef2;border:1px solid #333842;border-radius:8px;padding:12px 14px;margin:0 0 10px;}
+.num b{font-size:30px;color:#ffd666;margin-right:6px;}
+.num span{display:block;font-size:14px;color:#c9ced8;line-height:1.6;}
+.box{background:#1d2026;color:#eceef2;border:1px solid #333842;border-radius:8px;padding:14px 14px 12px;margin:14px 0;}
+dt{font-weight:bold;color:#fff;margin-top:8px;}
+dd{margin:0 0 4px;}
+a{color:#8cc4ff;word-break:break-all;}
+</style>
+</head>
+<body style="background:#14161a;color:#eceef2;">
+<main>
+
+<section style="border-top:none;padding-top:0">
+<p class="small">しげじー（Shigeru Ohara）</p>
+<h1>デザイン約25年の非エンジニアが、AIで仕事の仕組みを作っています。</h1>
+<p class="sub">自分の仕事で困ったことを、AIと一緒に自動化してきました。ここには、実際に動いているものを載せています。</p>
+<div class="nums">
+<div class="num"><b>302</b>回<span>AIの作業員が、最後まで完了した回数（試験を除く）</span></div>
+<div class="num"><b>191</b>件<span>失敗と改善の記録</span></div>
+<div class="num"><b>98</b>件<span>今も守っている決まり</span></div>
+</div>
+<p class="small">2026年12月3日時点の値です（試験の実行を除いています）。AIの作業員の記録は2026年10月10日から、失敗の記録は2026年5月から数えています。</p>
+</section>
+
+<section>
+<h2>いま動いている仕組み3つ</h2>
+<p>どれも、手作業では続かなくて作りました。「困っていたこと → 作った仕組み → 数字」の順に書きます。</p>
+
+<div class="box">
+<h3>歩き動画の自動編集と自動投稿</h3>
+<dl>
+<dt>困っていたこと</dt><dd>歩いて撮る動画を、編集して、題名や説明文を考えて、いくつものサービスに投稿するのが、手作業では続きませんでした。</dd>
+<dt>作った仕組み</dt><dd>撮った動画を決まった場所に入れると、日付ごとの整理、無音部分のカット、字幕づくりを自動でします。できた動画はAIが中身を読み取って、題名・説明文・サムネイルを用意し、投稿の予約が入るとYouTubeに投稿します。TikTokへの投稿も自動です。</dd>
+<dt>数字</dt><dd>記録が残っている2026年8月13日から12月2日までに、YouTubeへ96本を投稿しました。投稿のあった日は49日です。</dd>
+<dt>チャンネルを載せる目的</dt><dd>この仕組みが実際に動いている様子を、公開の場で誰でも確かめられるようにするためです。</dd>
+<dt>売り</dt><dd>撮るだけで、編集から投稿までを仕組みに任せ、記録が残る範囲で96本を出してきたことです。</dd>
+</dl>
+<p>歩いた動画を入れておくと、編集から投稿までAIが進めます。<br>YouTube：<a href="https://www.youtube.com/@51jikken">https://www.youtube.com/@51jikken</a></p>
+</div>
+
+<div class="box">
+<h3>指示書を置くとAIの作業員が動く受付</h3>
+<dl>
+<dt>困っていたこと</dt><dd>AIに仕事を頼むたびに、人が指示を貼り付けて渡すのが手間でした。</dd>
+<dt>作った仕組み</dt><dd>決まった形の指示書をフォルダに置くと、約1分以内に受付が見つけて、AIの作業員を起こします。作業員は同時に3人まで、ふだんは1日20回までで動き、終わると報告書を書きます。報告書が無いものは、失敗として数えます。</dd>
+<dt>数字</dt><dd>2026年10月10日から12月3日までに、試験を除いて387回の記録があり、完了は302回、失敗は75回でした。ほかは、受け付けなかったものや時間切れです。実行のあった日は53日です。</dd>
+</dl>
+<p>指示書を置くだけで、AIの作業員が動きます。失敗も隠さず数えています。</p>
+</div>
+
+<div class="box">
+<h3>失敗を決まりにする記録</h3>
+<dl>
+<dt>困っていたこと</dt><dd>AIは会話ごとに前のことを覚えていないので、同じ失敗が何度も起きました。</dd>
+<dt>作った仕組み</dt><dd>失敗が起きたら、何が起きたか、どう直したか、次に何を守るかを、日付をつけて記録します。くり返し守らせたいものは番号つきの決まりにして、作業の前にAIに読ませます。</dd>
+<dt>数字</dt><dd>失敗と改善の記録は53日分で191件です。今も効いている決まりは98件です。</dd>
+</dl>
+<p>失敗は記録に残して、決まりにします。</p>
+</div>
+</section>
+
+<section>
+<h2>公開しているもの：AIスキル集</h2>
+<p>スキルとは、AIに渡す「仕事の手順書」です。一度入れておくと、頼んだときにAIがその手順どおりに動きます。つまずいたことを決まりにして、決まりをスキルにしています。</p>
+<ul>
+<li><b>kiridashi-post</b>：長い記事から刺さる一点を抜き、URLを含めて140字以内のX（旧Twitter）の投稿文にします。字数はプログラムで数えます。</li>
+<li><b>long-to-short-promo</b>：ロング動画から、縦型30秒の宣伝用ショートを作ります。承認を3回はさみ、映像の混入や画面比のずれを検査してから渡します。</li>
+<li><b>character-sheet-scanner</b>：画像AIが描いたキャラクターを、設定画と同じ方法で測って比率の表にし、合否と数字つきの直し方を出します。</li>
+</ul>
+<p>GitHubで公開しています（無料で使えます。MITライセンス）。<br><a href="https://github.com/shigeg747/shigeg-skills">https://github.com/shigeg747/shigeg-skills</a></p>
+</section>
+
+<section>
+<h2>公開していないが、動いているもの</h2>
+<p>取引先や自分の情報が入るため、中身は公開できません。何をしているかだけ書きます。公開できないものがある、というのも本当のところです。</p>
+<ul>
+<li><b>請求書づくり</b>：メールの依頼文を貼ると、会社名・請求書番号・金額などを振り分けて、請求書のPDFを作ります。記録は台帳に残ります。メールの下書きまでは開きますが、送るのは人です。</li>
+<li><b>経理の仕分け</b>：領収書の写真やカードの明細を決まった箱に入れると、読み取って、月ごとの仕分けの一覧にします。人が○×を確かめてから、会計ソフトに取り込める形の帳簿ができます。</li>
+<li><b>詐欺メールの通報</b>：詐欺のメールを1通選んで1回操作すると、通報先あての通報メールが、元のメールを添付した状態で開きます。送信は人が押します。元のメールは消さずに、迷惑メールへ移します。</li>
+<li><b>GitHubへ上げる物に、鍵を入れない仕組み</b>：パスワードや鍵のような文字がコードに混ざったまま公開されるのを防ぎます。GitHubへ上げる前に調べて、見つかったら上げずに止まります。</li>
+</ul>
+<p class="small">どれも、最後に送る・決めるのは人にしています。</p>
+</section>
+
+<section>
+<h2>作り方の記録</h2>
+<p>つまずいたこと、直したこと、決まりにしたことを、note で書いています。</p>
+<p>note：<a href="https://note.com/shigeg747_">https://note.com/shigeg747_</a></p>
+</section>
+
+<section>
+<p>このページの文章も、AIと一緒に作りました。数字は、記録から数え直した値だけを載せています。</p>
+</section>
+
+<section>
+<h2>連絡先</h2>
+<p>お仕事のご相談や、お話を聞いてみたいときは、こちらからお願いします。</p>
+<ul>
+<li>メール：<a href="mailto:shigeg@shigeg.jp">shigeg@shigeg.jp</a></li>
+<li>note：<a href="https://note.com/shigeg747_">https://note.com/shigeg747_</a></li>
+<li>GitHub：<a href="https://github.com/shigeg747">https://github.com/shigeg747</a></li>
+</ul>
+</section>
+</main>
+<footer>しげじー</footer>
+</body>
+</html>
