@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>確認用ページ</title>
+<style>body{margin:0;font:17px/1.8 sans-serif;background:#F4EFEB;color:#2F4030;display:grid;place-items:center;min-height:100vh;text-align:center}p{padding:24px}</style></head>
+<body><p id="m">開いています…</p>
+<script>
+(async()=>{const m=document.getElementById('m');try{
+const key=decodeURIComponent(location.hash.slice(1));if(!key){m.textContent='このページは、送ってもらったリンクをそのまま押すと開きます。';return}
+const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const d=await (await fetch('data.json',{cache:'no-store'})).json();
+const b=await crypto.subtle.importKey('raw',new TextEncoder().encode(key),'PBKDF2',false,['deriveKey']);
+const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(d.s),iterations:d.n,hash:'SHA-256'},b,{name:'AES-GCM',length:256},false,['decrypt']);
+const t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:u(d.i)},k,u(d.c)));
+document.open();document.write(t);document.close();
+}catch(e){m.textContent='開けませんでした。リンクが途中で切れていないか確かめてください。'}})();
+</script></body></html>
